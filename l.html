@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyTongue</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            font-size: 3.5rem;
+            font-weight: bold;
+            color: #58a700;
+        }
+
+        .site-language {
+            font-size: 0.9rem;
+            color: #888;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .site-language:hover {
+            color: #555;
+        }
+
+        .dropdown {
+            display: none;
+            position: absolute;
+            top: 100%;
+            right: 0;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            border-radius: 5px;
+            z-index: 10;
+        }
+        
+
+        .dropdown span {
+            display: block;
+            padding: 10px;
+            font-size: 0.9rem;
+            color: #333;
+            cursor: pointer;
+        }
+
+        .dropdown span:hover {
+            background-color: #f4f4f4;
+        }
+
+        .site-language:hover .dropdown {
+            display: block;
+        }
+
+        .login-section {
+            background: linear-gradient(135deg, #ffffff, #f9f9f9);
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .login-section img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        .login-section h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .login-section p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: #666;
+        }
+
+        .login-section .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            margin: 10px;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .login-section .btn-green {
+            background-color: #58a700;
+            color: white;
+        }
+
+        .login-section .btn-green:hover {
+            background-color: #45a000;
+        }
+
+        .login-section .btn-white {
+            background-color: #ffffff;
+            color: #58a700;
+            border: 2px solid #58a700;
+        }
+
+        .login-section .btn-white:hover {
+            background-color: #f4f4f4;
+        }
+
+        .language-selector {
+            margin-top: 20px;
+            font-size: 0.9rem;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .language-selector span {
+            margin: 0 5px;
+            padding: 5px 10px;
+            background-color: #eee;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        .language-selector span:hover {
+            background-color: #ddd;
+        }
+
+        .fun-section {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 50px 20px;
+        background: linear-gradient(135deg, #ffffff, #f9f9f9);
+    }
+
+    .fun-content {
+        flex: 1;
+        padding-right: 20px;
+    }
+
+    .fun-image {
+        flex: 1;
+        text-align: right;
+    }
+    .hover-image {
+        max-width: 100%;
+        height: auto;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .hover-image:hover {
+        transform: scale(5.1);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">EasyTongue</div>
+        <div class="site-language">SITE LANGUAGE: ENGLISH ▼
+            <div class="dropdown">
+                <span>ENGLISH</span>
+                <span>HINDI</span>
+                <span>URDU</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="login-section">
+        <img src="Screenshot 2024-12-11 230906-removebg-preview.jpg" alt="Learning illustration">
+        <h1>The free, fun, and effective way to learn a language!</h1>
+        <p>Join millions of learners who are mastering new languages today.</p>
+        <a href="https://www.duolingo.com/register" class="btn btn-green">Get Started</a>
+        <a href="#" class="btn btn-white">I Already Have an Account</a>
+
+        <div class="language-selector">
+            <span>ENGLISH</span>
+            <span>SPANISH</span>
+            <span>FRENCH</span>
+            <span>GERMAN</span>
+            <span>ITALIAN</span>
+            <span>PORTUGUESE</span>
+            <span>DUTCH</span>
+        </div>
+    </section>
+    <section class="fun-section">
+        <div class="fun-content">
+            <h1 style="color: #58a700; font-size: 2.5rem; margin-bottom: 20px;">free. fun. effective.</h1>
+            <p style="font-size: 1.2rem; color: #666; margin-bottom: 30px;">
+                Learning with EasyTongue is fun, and <a href="#" style="color: #2b9ed6; text-decoration: none;">research shows that it works!</a>
+                With quick, bite-sized lessons, you’ll earn points and unlock new levels while gaining real-world communication skills.
+            </p>
+        </div>
+        <div class="fun-image">
+            <img src="lo.png" alt="Fun learning progress" style="max-width: 100%; height: auto;">
+        </div>
+    </section>
+</body>
+</html>
